@@ -22,6 +22,7 @@ This section will help guide you through the process of running this application
 - The form contains 3 entries, two of which are required, as denoted by a *
 - The 3 entries in order: the application location (required), the image location (optional), and the hotkey (required, alphanumeric, no differentiation between uppercase and lowercase, and ONLY 1 character)
 - In addition, only the third textbox can be inputted by the user (the other two textboxes are read-only). 
+- Only for the application location, you can drag and drop files onto its corresponding textbox to load up the shortcut's path.
 - Fill out the two required textbox fields, and press the Submit button to see your new application on the window.
 
 ### How to Run Loaded Applications
