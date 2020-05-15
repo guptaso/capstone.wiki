@@ -14,7 +14,7 @@ This section will help guide you through the process of running this application
 
 ### Running on "Open Application Lists" Option on the Navigation Drawer
 - To get to this, open the navigation drawer on the main window located on the top left
-- Click on the 6th item - Open Application Lists
+- Click on the 5th item - Open Application Lists
 - Whether or not you want to load previous layouts, press any of the Yes or No inputs (if you're a first time user, don't expect any loaded layouts)
 
 ### How to Add an Application
